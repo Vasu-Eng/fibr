@@ -1,0 +1,6 @@
+{
+  "name": "FIBR — Soluble Fibre Functional Water",
+  "description": "India's first soluble dietary fibre water. 7.5g of Japanese-inspired prebiotic resistant dextrin in every 500ml bottle. Zero sugar, crystal clear, tastes like pure water.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
